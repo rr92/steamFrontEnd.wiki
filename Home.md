@@ -1,1 +1,1 @@
-# Welcome to the SteamFrontEnd wiki!
+# Welcome to the SteamFrontEnd Wiki!
